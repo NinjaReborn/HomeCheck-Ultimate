@@ -48,7 +48,7 @@ Announcing requires raid leader or assistant (party leader in a party). In arena
 
 When several HomeCheck users are in the group, they elect one announcer per cast: the caster if they can announce it, otherwise the highest ranked eligible player. If the announcer is unavailable, for example in a loading screen, the next eligible players act as backups.
 
-| `/hck announcestatus` | Lists your announce status and that of the other HomeCheck users in the group, for troubleshooting announcements |
+You can use `/hck announcestatus` to list your announce status and that of the other HomeCheck users in the group, for troubleshooting announcements.
 
 ## Credits
 

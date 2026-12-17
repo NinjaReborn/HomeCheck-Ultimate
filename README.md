@@ -1,8 +1,13 @@
 # HomeCheck Ultimate
 
-A comprehensive raid cooldown tracker for World of Warcraft: Wrath of the Lich King (3.3.5a), based on a heavily modified version of [Homerocker's original HomeCheck](https://github.com/Homerocker/HomeCheck). 
+A comprehensive raid cooldown tracker for World of Warcraft: Wrath of the Lich King (3.3.5a) featuring:
+- Most of the in-game spells available for tracking.
+- High degree of UI customization.
+- Cooldown pinging to the group or whispered to the user.
+- A spell cast announcer for raid leaders and assists.
+- Optimized and bugfixed to the bone.
 
-It features most of the in-game spells available for tracking, a spell cast announcer for raid leaders and assists, high degree of UI customization, and is optimized and bugfixed to the bone.
+It is based on a heavily modified version of [Homerocker's original HomeCheck](https://github.com/Homerocker/HomeCheck). 
 
 ## Features
 

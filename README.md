@@ -1,0 +1,57 @@
+# HomeCheck Ultimate
+
+A comprehensive raid cooldown tracker for World of Warcraft: Wrath of the Lich King (3.3.5a), based on a heavily modified version of [Homerocker's original HomeCheck](https://github.com/Homerocker/HomeCheck). 
+It shows the cooldowns of your party or raid members as bars, including which target a spell was cast on, and can announce spell uses in the group chat.
+
+## Features
+
+- **Cooldown bars** for tracked spells of every party/raid member, with the spell's target shown on the bar.
+- **Spell groups and priorities:** sort tracked spells into separate frames and order them as you like.
+- **Customizable appearance:** bar textures, fonts, colors, sizes, icon and timer positions, title bars, and settings inherited between groups.
+- **Announcements:** leaders and assistants can have spell uses announced in party/raid chat. Several HomeCheck users in one group agree on a single announcer, so each cast is announced only once.
+- **Range awareness:** grey out or ungroup the spells of players who are out of range.
+- **Works with other addons:** reads cooldown messages from oRA, oRA3, BLT Raid Cooldowns, CTRA, RaidCooldowns and FatCooldowns, so players without HomeCheck are tracked too.
+- **Profiles** to keep different setups per character or role.
+- **Test Mode** to preview the layout with sample bars.
+- **Localized** in English, French, German, Spanish and Russian.
+
+## Installation
+
+1. Download the addon and extract it.
+2. Place the `HomeCheck` folder in `World of Warcraft\Interface\AddOns\`. The folder must be named `HomeCheck`.
+3. Restart the game (or run it), and make sure **HomeCheck Ultimate** is enabled in the AddOns list on the character screen.
+
+## Configuration
+
+Open the options with `/hck` or `/homecheck`, or from Interface -> AddOns -> HomeCheck Ultimate.
+
+- **Spells:** choose which spells are tracked from the Spells tab. Each tracked spell can be assigned to a spell group and given a priority in the list. Leaders and assistants can set spells to be announced to the group when they are used.
+- **Appearance:** customize the look of the cooldown bars in the Groups tab. You can also grey out or ungroup the spells of out of range players.
+- **Profiles:** create and manage configuration profiles from the Profiles tab.
+- **Comms:** choose which other cooldown tracking addons' messages are read. Only change this if you have specific issues.
+
+## Usage
+
+- **Positioning:** move frames by dragging them from the top side or the title bar. The spell list grows downward as more spells are added.
+- **Pinging:** Shift-Click a tracked spell to ping its cooldown in party/raid chat. Ctrl-Click to whisper it to the player.
+
+## Announcements
+
+Announcing requires raid leader or assistant (party leader in a party). In arenas anyone can announce. In battlegrounds only the leader and players who enabled force announce can announce.
+
+When several HomeCheck users are in the group, they elect one announcer per cast: the caster if they can announce it, otherwise the highest ranked eligible player. If the announcer is unavailable, for example in a loading screen, the next eligible players act as backups.
+
+| `/hck announcestatus` | Lists your announce status and that of the other HomeCheck users in the group, for troubleshooting announcements |
+
+## Credits
+
+- **NinjaReborn:** main developer
+- **Homerocker:** original HomeCheck
+- **AdelSehic:** contributor
+- **arkrosclou:** contributor
+
+## License
+
+HomeCheck Ultimate is a modified version of Homerocker's HomeCheck and, like the original, is released under the [GNU General Public License v3.0](LICENSE).
+
+Bundled libraries keep their own licenses: Ace3 (BSD-style), LibGroupTalents (GPL v3), LibSharedMedia and LibTalentQuery (LGPL v2.1), and LibRangeCheck (public domain).

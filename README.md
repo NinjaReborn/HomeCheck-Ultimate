@@ -50,6 +50,10 @@ When several HomeCheck users are in the group, they elect one announcer per cast
 
 You can use `/hck announcestatus` to list your announce status and that of the other HomeCheck users in the group, for troubleshooting announcements.
 
+## Addon Limitations
+
+Although this addon is made to take the player's combat log as the main source of truth, abilities cast by teammates outside the player's range are at the mercy of how accurate their addons are in reporting them.
+
 ## Credits
 
 - **NinjaReborn:** main developer

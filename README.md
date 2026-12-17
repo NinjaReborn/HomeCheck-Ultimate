@@ -7,6 +7,7 @@ A comprehensive raid cooldown tracker for World of Warcraft: Wrath of the Lich K
 - A spell cast announcer for raid leaders and assists.
 - Capability to communicate with most other similar addons for maximum accuracy.
 - Optimized and bugfixed to the bone.
+- Localized in English, French, German, Spanish and Russian.
 
 It is based on a heavily modified version of [Homerocker's original HomeCheck](https://github.com/Homerocker/HomeCheck). 
 
@@ -20,7 +21,6 @@ It is based on a heavily modified version of [Homerocker's original HomeCheck](h
 - **Works with other addons:** reads cooldown messages from oRA, oRA3, BLT Raid Cooldowns, CTRA, RaidCooldowns and FatCooldowns, so players without HomeCheck are tracked too.
 - **Profiles** to keep different setups per character or role.
 - **Test Mode** to preview the layout with sample bars.
-- **Localized** in English, French, German, Spanish and Russian.
 
 ## Installation
 

@@ -2,7 +2,7 @@
 
 A comprehensive raid cooldown tracker for World of Warcraft: Wrath of the Lich King (3.3.5a), based on a heavily modified version of [Homerocker's original HomeCheck](https://github.com/Homerocker/HomeCheck). 
 
-It shows the cooldowns of your party or raid members as bars, including which target a spell was cast on, and can announce spell uses in the group chat.
+It features most of the in-game spells available for tracking, a spell cast announcer feature, high degree of UI customization, and is optimized and bugfixed to the bone.
 
 ## Features
 

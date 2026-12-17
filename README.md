@@ -5,6 +5,7 @@ A comprehensive raid cooldown tracker for World of Warcraft: Wrath of the Lich K
 - High degree of UI customization.
 - Cooldown pinging to the group or whispered to the user.
 - A spell cast announcer for raid leaders and assists.
+- Capability to communicate with most other similar addons for maximum accuracy.
 - Optimized and bugfixed to the bone.
 
 It is based on a heavily modified version of [Homerocker's original HomeCheck](https://github.com/Homerocker/HomeCheck). 

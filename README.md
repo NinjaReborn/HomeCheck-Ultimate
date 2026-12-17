@@ -5,7 +5,7 @@ A comprehensive raid cooldown tracker for World of Warcraft: Wrath of the Lich K
 - High degree of UI customization.
 - Cooldown pinging to the group or whispered to the user.
 - A spell cast announcer for raid leaders and assists.
-- Capability to communicate with most other similar addons for maximum accuracy.
+- Capable to communicate with most similar addons for maximum accuracy.
 - Optimized and bugfixed to the bone.
 - Localized in English, French, German, Spanish and Russian.
 

@@ -44,7 +44,7 @@ Open the options with `/hck` or `/homecheck`, or from Interface -> AddOns -> Hom
 
 ## Announcements
 
-Announcing requires raid leader or assistant (party leader in a party). In arenas anyone can announce. In battlegrounds only the leader and players who enabled force announce can announce.
+Announcing requires raid leader or assistant (party leader in a party). In arenas anyone can announce. In battlegrounds only the leader can announce.
 
 When several HomeCheck users are in the group, they elect one announcer per cast: the caster if they can announce it, otherwise the highest ranked eligible player. If the announcer is unavailable, for example in a loading screen, the next eligible players act as backups.
 

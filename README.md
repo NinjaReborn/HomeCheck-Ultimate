@@ -18,7 +18,7 @@ It is based on a heavily modified version of [Homerocker's original HomeCheck](h
 - **Customizable appearance:** bar textures, fonts, colors, sizes, icon and timer positions, title bars, and settings inherited between groups.
 - **Announcements:** leaders and assistants can have spell uses announced in party/raid chat. Several HomeCheck users in one group agree on a single announcer, so each cast is announced only once.
 - **Range awareness:** grey out or ungroup the spells of players who are out of range.
-- **Works with other addons:** reads cooldown messages from oRA, oRA3, BLT Raid Cooldowns, CTRA, RaidCooldowns and FatCooldowns, so players without HomeCheck are tracked too.
+- **Works with other addons:** reads cooldown messages from oRA, oRA3, BLT Raid Cooldowns, CTRA, RaidCooldowns and FatCooldowns, so players outside your range without HomeCheck are tracked too.
 - **Profiles** to keep different setups per character or role.
 - **Test Mode** to preview the layout with sample bars.
 

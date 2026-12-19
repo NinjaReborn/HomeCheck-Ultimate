@@ -52,7 +52,7 @@ You can use `/hck announcestatus` to list your announce status and that of the o
 
 ## Addon Limitations
 
-Although this addon is made to take the player's combat log as the main source of truth, abilities cast by teammates outside the player's range are at the mercy of how accurate their addons are in reporting them.
+Although this addon takes player's combat log as the main source of truth, abilities cast by teammates outside the player's range are at the mercy of how accurate their addons are in reporting them.
 
 ## Credits
 

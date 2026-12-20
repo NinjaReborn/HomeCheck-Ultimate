@@ -11,6 +11,14 @@ A comprehensive raid cooldown tracker for World of Warcraft: Wrath of the Lich K
 
 It is based on a heavily modified version of [Homerocker's original HomeCheck](https://github.com/Homerocker/HomeCheck). 
 
+## Interface
+<p align="center">
+  <a href="images/cd-bars.png"><img src="images/cd-bars.png" height="320" alt="Cooldown bars"></a>
+  <a href="images/config-menu.png"><img src="images/config-menu.png" height="320" alt="Options window"></a>
+  <br>
+  <a href="images/announcer.png"><img src="images/announcer.png" alt="Announcements in raid chat"></a>
+</p>
+
 ## Features
 
 - **Cooldown bars** for tracked spells of every party/raid member, with the spell's target shown on the bar.

@@ -30,7 +30,7 @@ It is based on a heavily modified version of [Homerocker's original HomeCheck](h
 
 ## Configuration
 
-Open the options with `/hck` or `/homecheck`, or from Interface -> AddOns -> HomeCheck Ultimate.
+Open the options with `/hck` or `/homecheck` commands, or from Interface -> AddOns -> HomeCheck Ultimate.
 
 - **Spells:** choose which spells are tracked from the Spells tab. Each tracked spell can be assigned to a spell group and given a priority in the list. Leaders and assistants can set spells to be announced to the group when they are used.
 - **Appearance:** customize the look of the cooldown bars in the Groups tab. You can also grey out or ungroup the spells of out of range players.
